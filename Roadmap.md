@@ -1,8 +1,10 @@
 ## Future Release
-- Add safety functions
 - Support ES6
 
 ## Implemented
+
+### v1.1.0
+- Add safety functions
 
 ### v1.0.0
 

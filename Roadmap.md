@@ -3,6 +3,9 @@
 
 ## Implemented
 
+### v1.2.0
+- Add `angelFall` function
+
 ### v1.1.0
 - Add safety functions
 

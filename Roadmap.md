@@ -1,5 +1,6 @@
 ## Future Release
 - Add change log
+- Add benchmark with `benchmark.js`
 - (Support ES6)
 
 ## Implemented

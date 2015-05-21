@@ -1,5 +1,6 @@
 ## Future Release
-- Support ES6
+- Add change log
+- (Support ES6)
 
 ## Implemented
 

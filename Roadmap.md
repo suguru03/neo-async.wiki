@@ -1,9 +1,11 @@
 ## Future Release
-- Add change log
-- Add benchmark with `benchmark.js`
-- (Support ES6)
+- Remove `thisArg` param
+- Remove `safe` functions (already avoid stack overflow)
 
 ## Implemented
+### v1.3.0
+- Add change log
+- Add benchmark with `benchmark.js`
 
 ### v1.2.0
 - Add `angelFall` function

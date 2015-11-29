@@ -1,6 +1,6 @@
 ## Future Release (v2.0)
 - Fix argument order of `transform`
-- Fix to handle an error anytime ('filter', 'reject', 'detect', 'pick', 'omit', 'some', 'every')
+- Fix to handle an error anytime (`filter`, `reject`, `detect`, `pick`, `omit`, `some`, `every`)
 - Remove `safe` functions (already avoid stack overflow)
 
 ## Implemented

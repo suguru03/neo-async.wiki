@@ -1,8 +1,23 @@
-## Future Release
-- Remove `thisArg` param
+## Future Release (v2.0)
+- Fix argument order of `transform`
+- Fix to handle an error anytime ('filter', 'reject', 'detect', 'pick', 'omit', 'some', 'every')
 - Remove `safe` functions (already avoid stack overflow)
 
 ## Implemented
+
+### v1.7.0
+- Update `queue`, `cargo` and `auto`
+
+### v1.6.0
+- Add feature of `omit`
+
+### v1.5.0
+- Support Symbol iterator
+- Fix to use `setImmediate` on v0.10.x
+
+### v1.4.0
+- Remove `thisArg` param
+
 ### v1.3.0
 - Add change log
 - Add benchmark with `benchmark.js`

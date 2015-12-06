@@ -5,6 +5,10 @@
 
 ## Implemented
 
+### v1.7.1
+- Modify `whilst`, `doWhilst`, `until` and `doUntil` to get the last result
+- Fix bug of `auto` when it has a concurrency option without callback
+
 ### v1.7.0
 - Update `queue`, `cargo` and `auto`
 

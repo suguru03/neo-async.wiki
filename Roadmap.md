@@ -5,6 +5,9 @@
 
 ## Implemented
 
+### v1.7.2
+- Fix `auto` to stop after error
+
 ### v1.7.1
 - Modify `whilst`, `doWhilst`, `until` and `doUntil` to get the last result
 - Fix bug of `auto` when it has a concurrency option without callback

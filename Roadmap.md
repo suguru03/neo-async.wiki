@@ -2,8 +2,13 @@
 - Fix argument order of `transform`
 - Fix to handle an error anytime (`filter`, `reject`, `detect`, `pick`, `omit`, `some`, `every`)
 - Remove `safe` functions (already avoid stack overflow)
+- Remove `unConflict`, `safeNextTick`
 
 ## Implemented
+
+### v1.7.3
+- Add feature of `unsaturated` to `queue`
+- Add `default` param
 
 ### v1.7.2
 - Fix `auto` to stop after error

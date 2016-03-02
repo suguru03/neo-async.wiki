@@ -6,6 +6,9 @@
 
 ## Implemented
 
+### v1.7.4
+- Add `race`
+
 ### v1.7.3
 - Add feature of `unsaturated` to `queue`
 - Add `default` param

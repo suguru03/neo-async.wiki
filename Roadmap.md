@@ -5,6 +5,8 @@
 - Remove `unConflict`, `safeNextTick`
 
 ## Implemented
+### v1.7.5
+- Fix `auto` not to allow double callback
 
 ### v1.7.4
 - Add `race`

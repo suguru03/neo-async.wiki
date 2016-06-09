@@ -1,8 +1,11 @@
 ## Future Release (v2.0)
 - Fix argument order of `transform`
 - Fix to handle an error anytime (`filter`, `reject`, `detect`, `pick`, `omit`, `some`, `every`)
+- Fix callback argument order of `auto`
 - Remove `safe` functions (already avoid stack overflow)
 - Remove `unConflict`, `safeNextTick`
+- Add `safe` and `fast` mode
+- Add `autoInject`
 
 ## Implemented
 ### v1.7.5

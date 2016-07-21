@@ -1,9 +1,16 @@
-## Future Release (v2.0)
+## v2.0.0
+
+### Breaking Change
 - Fix argument order of `transform`
-- Fix to handle an error anytime (`filter`, `reject`, `detect`, `pick`, `omit`, `some`, `every`)
+- `filter`, `reject`, `detect`, `pick`, `omit`, `some`, `every`
+  - Those functions always return an error as first argument and the result as second argument.
 - Fix callback argument order of `auto`
-- Remove `safe` functions (already avoid stack overflow)
+- Remove `safe` (already avoid stack overflow)
 - Remove `unConflict`, `safeNextTick`
+- `queue`, `priorityQueue` and `cargo`
+  - `q.tasks` -> `q._tasks`
+
+### Feature
 - Add `safe` and `fast` mode
 - Add `autoInject`
 
